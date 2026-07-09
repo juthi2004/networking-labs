@@ -14,7 +14,10 @@ Build a simple LAN using one router and two switches.
 ## Files
 
 - router-switch.pkt
-- topology.png
+
+## Network Topology
+
+![Network Topology](topology.png)
 
 ## Tasks Performed
 
