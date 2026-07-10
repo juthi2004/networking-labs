@@ -3,6 +3,10 @@
 ## Objective
 Create a basic LAN using Cisco Packet Tracer and verify connectivity.
 
+## Topics
+- Cisco Packet Tracer
+- LAN Configuration
+
 ## Devices Used
 - 1 Cisco 2960 Switch
 - 5 PCs
